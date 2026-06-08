@@ -25,11 +25,17 @@ A full-stack AI movie recommendation application built with:
 ## Architecture
 
 React Frontend
+
 ↓
+
 FastAPI Backend
+
 ↓
+
 Content-Based Recommender
+
 ↓
+
 MovieLens Dataset
 
 ---
