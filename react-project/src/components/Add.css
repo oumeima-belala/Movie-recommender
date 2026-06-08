@@ -1,0 +1,30 @@
+.add-content {
+  padding: 20px 0;
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+.add-content .input-container input {
+  width: 100%;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.add-content .input-container input::placeholder {
+  color: var(--text-muted);
+}
+
+.add-content .input-container input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.15);
+}
+
+.results {
+  padding: 0;
+  margin: 0;
+}

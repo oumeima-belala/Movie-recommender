@@ -1,0 +1,105 @@
+.header {
+  background: var(--bg-dark);
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.header-transparent {
+  background: linear-gradient(to bottom, rgba(13, 13, 13, 0.95) 0%, transparent 100%);
+  border-bottom: none;
+  position: fixed;
+  width: 100%;
+  backdrop-filter: none;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.header a {
+  text-decoration: none;
+  transition: all 0.2s ease;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.header a:hover {
+  color: #fff;
+}
+
+.header .logo a {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: 1.75rem;
+  color: #fff;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-icon {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.header .nav {
+  display: flex;
+  align-items: center;
+}
+
+.header .nav li {
+  display: inline-block;
+  margin-right: 28px;
+}
+
+.header .nav li:last-child {
+  margin-right: 0;
+}
+
+.header .nav a.active {
+  color: #fff;
+  font-weight: 600;
+}
+
+.header .nav .btn-nav {
+  background: var(--accent);
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.header .nav .btn-nav:hover {
+  background: var(--accent-hover);
+  opacity: 1;
+}
+
+@media (max-width: 575px) {
+  .header .nav li {
+    margin-right: 12px;
+  }
+
+  .header .nav a {
+    font-size: 0.85rem;
+  }
+
+  .header .nav .btn-nav {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .header .logo a {
+    font-size: 1.4rem;
+  }
+}
